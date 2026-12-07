@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Manthan Andhyal</h1>
 
-<h3 align="center">📊 Data Science Enthusiast | BTech 3rd Year Student | Machine Learning Learner</h3>
+<h3 align="center">📊 Data Science Engineer | BTech 3rd Year Student | Machine Learning Learner</h3>
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Exploring+Data+Science;Learning+Machine+Learning;Turning+Data+Into+Insights!" />
